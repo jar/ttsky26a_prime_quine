@@ -1,8 +1,8 @@
 # Tiny Tapeout project information
 project:
-  title:       "Prime Quine"
+  title:       "Single Tile VGA Quine"
   author:      "James Ross"
-  discord:     "jar#1709"
+  discord:     "jar1709"
   description: "This circuit takes no input and reproduces its own source code as VGA output"
   language:    "Verilog"
   clock_hz:    25175000
